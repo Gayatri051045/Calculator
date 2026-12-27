@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap");
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at top left, #d8e4ff, transparent 40%), #f4f6fb;
+  font-family: "DM Sans", sans-serif;
+  color: #182033;
+  padding: 24px;
+}
+.app {
+  width: min(100%, 390px);
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+.logo {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  background: #5c63e6;
+  color: #fff;
+  font-size: 1.7rem;
+}
+h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+header p {
+  margin: 4px 0 0;
+  color: #7b8497;
+  font-size: 0.85rem;
+}
+.calculator {
+  padding: 18px;
+  background: #171b2c;
+  border-radius: 26px;
+  box-shadow: 0 25px 55px #25305a30;
+}
+.display {
+  min-height: 115px;
+  padding: 18px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+.previous {
+  color: #939bb7;
+  min-height: 24px;
+  font-size: 1rem;
+}
+.display output {
+  color: white;
+  font-size: 2.7rem;
+  font-weight: 500;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+.keys button {
+  height: 62px;
+  border: 0;
+  border-radius: 17px;
+  background: #292e43;
+  color: #f6f7ff;
+  font: 600 1.2rem inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition:
+    transform 0.12s,
+    filter 0.12s;
+}
+.keys button:hover {
+  filter: brightness(1.2);
+}
+.keys button:active {
+  transform: scale(0.95);
+}
+.keys .utility {
+  background: #41465e;
+  color: #cbd1e8;
+}
+.keys .operator {
+  background: #343b60;
+  color: #aeb8ff;
+}
+.keys .equals {
+  background: #6d72f2;
+  color: white;
+  box-shadow: 0 8px 18px #6d72f255;
+}
+.hint {
+  text-align: center;
+  color: #7b8497;
+  font-size: 0.82rem;
+  margin-top: 18px;
+}
+@media (max-width: 380px) {
+  .keys {
+    gap: 7px;
+  }
+  .keys button {
+    height: 56px;
+  }
+  .calculator {
+    padding: 13px;
+  }
+}
